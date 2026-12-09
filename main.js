@@ -74,6 +74,10 @@
   lb.addEventListener('click', closeLb);
   addEventListener('keydown', e => e.key === 'Escape' && closeLb());
 
+  document.querySelectorAll('[data-zoom]').forEach(btn => {
+    btn.addEventListener('click', () => btn.closest('.showcase, .pcard').querySelector('.zoomable').click());
+  });
+
   /* Neural network canvas */
   const cv = document.getElementById('neural');
   const ctx = cv.getContext('2d');
