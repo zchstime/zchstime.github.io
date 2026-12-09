@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>钟超辉 · AI 产品研发与政企 AI 赋能</title>
+<meta name="description" content="钟超辉，AI 高级讲师、技术总监。专注智能体产品研发与政企 AI 培训，100+ 场培训、5000+ 人次覆盖，12 款鸿蒙应用上架。">
+<meta name="theme-color" content="#07080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f3dfae'/%3E%3Cstop offset='1' stop-color='%239c7c3e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' font-weight='900' text-anchor='middle' fill='%2317130a'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand">
+    <span class="brand-mark">Z</span>
+    <span class="brand-text">钟超辉<em>ZHONG CHAOHUI</em></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about">关于</a>
+    <a href="#works">作品</a>
+    <a href="#agents">智能体</a>
+    <a href="#opensource">开源</a>
+    <a href="#apps">应用</a>
+    <a href="#training">培训</a>
+    <a href="#journey">履历</a>
+  </nav>
+  <a href="#contact" class="btn btn-gold btn-sm nav-cta">合作洽谈</a>
+  <button class="nav-toggle" id="navToggle" aria-label="菜单"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="neural" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="dot"></span>AI PRODUCT ENGINEER &nbsp;×&nbsp; AI EDUCATOR · 2026</p>
+      <h1 class="hero-title reveal">
+        <span class="line">让复杂的 AI，</span>
+        <span class="line">成为组织<span class="gold-text">用得上</span>的</span>
+        <span class="line">生产力。</span>
+      </h1>
+      <p class="hero-sub reveal">
+        我是<strong>钟超辉</strong>，AI 高级讲师 · 技术总监。<br>
+        十五年横跨软件研发、技术教学与团队经营，一手做智能体产品，一手把 AI 带进政府与企业的真实业务现场。
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#works" class="btn btn-gold">浏览作品 <i class="arrow">→</i></a>
+        <a href="#training" class="btn btn-ghost">政企培训方案</a>
+      </div>
+      <dl class="hero-stats reveal">
+        <div><dt><span class="count" data-to="15">0</span><sup>年+</sup></dt><dd>技术教育与人才培养</dd></div>
+        <div><dt><span class="count" data-to="100">0</span><sup>场+</sup></dt><dd>政企与教育培训</dd></div>
+        <div><dt><span class="count" data-to="5000">0</span><sup>人+</sup></dt><dd>累计覆盖学员</dd></div>
+        <div><dt><span class="count" data-to="18">0</span><sup>款</sup></dt><dd>鸿蒙与 iOS 应用发布</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+      <div class="portrait-halo"></div>
+      <img class="portrait" src="assets/img/portrait.webp" alt="钟超辉" width="1000" height="1333">
+      <div class="chip chip-1"><b>Agent</b> 工作流</div>
+      <div class="chip chip-2"><b>RAG</b> 检索增强</div>
+      <div class="chip chip-3"><b>36</b> 个企业智能体技能包</div>
+      <div class="chip chip-4"><b>WorkBuddy</b> 专家智能体</div>
+      <div class="hero-name-tag">
+        <span>深圳 · 珠海</span>
+        <strong>政企 AI 培训与组织赋能专家</strong>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="向下滚动"><span></span>SCROLL</a>
+</section>
+
+<!-- CLIENT MARQUEE -->
+<section class="marquee" aria-label="服务机构">
+  <div class="marquee-track">
+    <span>顺丰科技</span><i>◆</i><span>三鑫科技</span><i>◆</i><span>赫名迪科技</span><i>◆</i><span>深圳龙岗区党委团委</span><i>◆</i><span>南山街道总工会</span><i>◆</i><span>深圳北大青鸟</span><i>◆</i><span>传智教育 · 黑马程序员</span><i>◆</i><span>珠海平行时空文化科技</span><i>◆</i>
+    <span>顺丰科技</span><i>◆</i><span>三鑫科技</span><i>◆</i><span>赫名迪科技</span><i>◆</i><span>深圳龙岗区党委团委</span><i>◆</i><span>南山街道总工会</span><i>◆</i><span>深圳北大青鸟</span><i>◆</i><span>传智教育 · 黑马程序员</span><i>◆</i><span>珠海平行时空文化科技</span><i>◆</i>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span>01</span>ABOUT</p>
+      <h2>懂技术、懂教学，<br>也懂组织如何<span class="gold-text">培养人才</span>。</h2>
+      <p class="lead">不只讲工具操作，而是帮组织完成认知升级、岗位提效与场景落地。研发、经营与授课三段经历互相补充：能理解业务目标，组织研发交付，再让使用者真正掌握新工具与新流程。</p>
+    </div>
+
+    <div class="duo">
+      <article class="duo-card reveal spot">
+        <div class="duo-top">
+          <span class="duo-index">ROLE · 01</span>
+          <span class="duo-tag">现任</span>
+        </div>
+        <h3>技术总监</h3>
+        <p class="duo-org">珠海市平行时空文化科技有限公司</p>
+        <p>负责公司 AI 产品研发，主导「富而喜悦 · 来一桔」小程序、H5 与运营后台，建设客户转化漏斗、经营看板、电子沙盘与 AI 智能体中心，让业务流程可追踪、可运营。</p>
+        <ul class="tick">
+          <li>LLM 应用 · RAG 检索 · Agent 工作流</li>
+          <li>Spring Boot / Vue / uni-app 全栈交付</li>
+          <li>鸿蒙 12 款上架 · iOS 6 款可分发</li>
+        </ul>
+      </article>
+      <article class="duo-card reveal spot">
+        <div class="duo-top">
+          <span class="duo-index">ROLE · 02</span>
+          <span class="duo-tag">特聘</span>
+        </div>
+        <h3>AI 高级讲师</h3>
+        <p class="duo-org">政府 · 科技企业 · 职业教育机构</p>
+        <p>受聘深圳龙岗区党委团委 AI 高级讲师、顺丰科技与三鑫科技特聘企业讲师。把大模型、智能体与 AI 办公拆成听得懂、练得会、能迁移的方法。</p>
+        <ul class="tick">
+          <li>100+ 场培训 · 5,000+ 人次覆盖</li>
+          <li>单场技术直播最高 2.6 万人在线</li>
+          <li>连续 12 个月教学口碑平均 99 分</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar reveal"><span>01</span><h4>政企服务经验</h4><p>理解政府、企业与教育机构不同的沟通方式与培训目标。</p></div>
+      <div class="pillar reveal"><span>02</span><h4>技术工程底座</h4><p>软件设计师 + 高级信息技术教师双资质，讲得清原理，也做得出实战。</p></div>
+      <div class="pillar reveal"><span>03</span><h4>课程转化能力</h4><p>把复杂技术拆解为可演练、可复用、可迁移的工作方法。</p></div>
+      <div class="pillar reveal"><span>04</span><h4>规模化培养经验</h4><p>7 年分校校长经历，校区扭亏为盈，持续向总部输送管理人才。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="section section-dark" id="works">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span>02</span>SELECTED WORKS</p>
+      <h2>从业务前台到运营后台，<br>交付<span class="gold-text">完整闭环</span>的 AI 产品。</h2>
+      <p class="lead">以下均为本人负责产品与技术研发的真实上线作品，界面为实际页面截图。</p>
+    </div>
+
+    <!-- Featured case: Laiyiju -->
+    <article class="case case-feature reveal">
+      <div class="case-meta">
+        <span class="case-no">CASE 01</span>
+        <h3>来一桔客户运营平台</h3>
+        <p class="case-tags">小程序 · H5 客户端 · 运营管理后台 · 电子沙盘</p>
+        <p>围绕用户「推演、学习、购买、持续服务」的完整旅程，建设前端产品与后台运营能力。以统一业务流程衔接客户触达、注册、体验、付费与复购，把分散的用户行为和订单状态转为运营可查看、可处理的业务流程。</p>
+        <div class="case-kpis">
+          <div><b>3</b><span>端协同</span></div>
+          <div><b>漏斗</b><span>客户转化</span></div>
+          <div><b>看板</b><span>经营指标</span></div>
+        </div>
+        <a class="link-arrow" href="https://fexy.laiyiju.com" target="_blank" rel="noopener">fexy.laiyiju.com <i>↗</i></a>
+      </div>
+      <div class="case-stage">
+        <figure class="frame frame-browser zoomable">
+          <div class="frame-bar"><i></i><i></i><i></i><span>ht.laiyiju.com · 管理后台</span></div>
+          <img src="assets/img/laiyiju-admin.webp" alt="来一桔管理后台：经营指标与客户转化漏斗" loading="lazy">
+        </figure>
+        <figure class="frame frame-phone phone-a zoomable"><img src="assets/img/laiyiju-h5-learn.webp" alt="来一桔 H5 学习与训练营" loading="lazy"></figure>
+        <figure class="frame frame-phone phone-b zoomable"><img src="assets/img/laiyiju-h5-sandbox.webp" alt="来一桔 H5 推演服务入口" loading="lazy"></figure>
+      </div>
+    </article>
+
+    <!-- Agent center -->
+    <article class="case case-split reveal">
+      <figure class="frame frame-browser zoomable">
+        <div class="frame-bar"><i></i><i></i><i></i><span>来一桔 · AI 智能体中心</span></div>
+        <img src="assets/img/agent-center-v35.webp" alt="来一桔 AI 智能体中心" loading="lazy">
+      </figure>
+      <div class="case-meta">
+        <span class="case-no">CASE 02</span>
+        <h3>来一桔 AI 智能体中心</h3>
+        <p class="case-tags">智能体产品设计 · 分层 AI 陪练</p>
+        <p>把教练业务拆成可被 AI 持续执行、可被用户直接调用的服务场景：带盘助手、客户转化、品牌内容、自我精进四类，配套分层 AI 陪练。</p>
+        <div class="case-kpis">
+          <div><b><span class="count" data-to="4">0</span></b><span>类场景</span></div>
+          <div><b><span class="count" data-to="12">0</span></b><span>个业务智能体</span></div>
+          <div><b><span class="count" data-to="5">0</span></b><span>档 AI 陪练</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Sandbox -->
+    <article class="case case-split case-reverse reveal">
+      <div class="case-meta">
+        <span class="case-no">CASE 03</span>
+        <h3>电子沙盘智能推演平台</h3>
+        <p class="case-tags">教练控制端 · 玩家推演端 · 实时协同</p>
+        <p>打通教练控制端与玩家推演端，把线下带盘流程沉淀为可运营的数字产品。实时状态同步、资源发放与审核、报名与角色权限、结果报告与 API 协同，一体化完成。</p>
+        <ul class="tick">
+          <li>教练控制中心：开局、发放资源、审核、日志</li>
+          <li>玩家推演界面：棋盘、资产、实时排行</li>
+          <li>PC 运营后台：客户归因、券与配额、主题盘审核、任务奖励</li>
+        </ul>
+      </div>
+      <div class="stack-shots">
+        <figure class="frame frame-browser zoomable">
+          <div class="frame-bar"><i></i><i></i><i></i><span>教练控制端</span></div>
+          <img src="assets/img/sandbox-coach.webp" alt="电子沙盘教练控制端" loading="lazy">
+        </figure>
+        <figure class="frame frame-browser zoomable">
+          <div class="frame-bar"><i></i><i></i><i></i><span>玩家推演端</span></div>
+          <img src="assets/img/sandbox-player.webp" alt="电子沙盘玩家推演端" loading="lazy">
+        </figure>
+      </div>
+    </article>
+
+    <!-- Bento of products -->
+    <div class="bento">
+      <a class="tile tile-wide reveal spot" href="https://mj.laiyiju.com" target="_blank" rel="noopener">
+        <div class="tile-img zoom-off"><img src="assets/img/miaoji.webp" alt="录音妙记逐字稿" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">语音 AI</span>
+          <h4>录音妙记</h4>
+          <p>录音或上传音频，自动生成分段逐字稿、说话人标记与智能纪要，一键复制导出。</p>
+          <span class="tile-link">mj.laiyiju.com ↗</span>
+        </div>
+      </a>
+      <a class="tile tile-tall reveal spot" href="https://en.laiyiju.com" target="_blank" rel="noopener">
+        <div class="tile-img tile-img-contain"><img src="assets/img/englishtalk.webp" alt="English Talk 对话设置" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">语音 AI</span>
+          <h4>English Talk</h4>
+          <p>英语语音陪练：自由对话、情景扮演，Coco / Alex / Jordan 多陪练人设可配置。</p>
+          <span class="tile-link">en.laiyiju.com ↗</span>
+        </div>
+      </a>
+      <a class="tile reveal spot" href="https://xy.laiyiju.com" target="_blank" rel="noopener">
+        <div class="tile-img"><img src="assets/img/xingyu.webp" alt="星屿学园" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">AI 学习</span>
+          <h4>星屿学园</h4>
+          <p>拍照识题、练习任务、游戏化关卡与学习反馈。</p>
+          <span class="tile-link">xy.laiyiju.com ↗</span>
+        </div>
+      </a>
+      <div class="tile reveal spot">
+        <div class="tile-img"><img src="assets/img/cockpit-dashboard.webp" alt="工程运营驾驶舱" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">数据 Agent</span>
+          <h4>工程运营驾驶舱</h4>
+          <p>工程台账 CSV 清洗、风险识别与可交互看板，Agent 蓝图定义周报生成与人工复核。</p>
+          <span class="tile-note">界面为匿名培训构造样例</span>
+        </div>
+      </div>
+      <a class="tile reveal spot" href="https://www.aijiuming.cn" target="_blank" rel="noopener">
+        <div class="tile-img"><img src="assets/img/toolbox.webp" alt="在线工具箱" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">工具平台</span>
+          <h4>在线工具箱</h4>
+          <p>140 个开发与办公工具，覆盖 JSON、格式转换、加解密等。</p>
+          <span class="tile-link">aijiuming.cn ↗</span>
+        </div>
+      </a>
+      <a class="tile reveal spot" href="https://www.aicodehome.com" target="_blank" rel="noopener">
+        <div class="tile-img"><img src="assets/img/ainav.webp" alt="AI 导航" loading="lazy"></div>
+        <div class="tile-body">
+          <span class="tile-cat">资源平台</span>
+          <h4>AI 导航</h4>
+          <p>按办公、编程、写作、图像等场景组织 AI 工具资源。</p>
+          <span class="tile-link">aicodehome.com ↗</span>
+        </div>
+      </a>
+      <a class="tile tile-cta reveal spot" href="https://aijiuming.com" target="_blank" rel="noopener">
+        <div class="tile-body">
+          <span class="tile-cat">MORE</span>
+          <h4>更多作品与课程体系</h4>
+          <p>技术文章、课程体系与持续更新的 AI 实战作品，都在个人技术主页。</p>
+          <span class="tile-link">aijiuming.com ↗</span>
+        </div>
+        <span class="tile-cta-mark">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- AGENTS -->
+<section class="section" id="agents">
+  <div class="container">
+    <div class="agents">
+      <div class="section-head reveal">
+        <p class="kicker"><span>03</span>AI AGENTS</p>
+        <h2>WorkBuddy<br>企业<span class="gold-text">智能体技能库</span></h2>
+        <p class="lead">把业务方法、执行流程、质量检查和人工复核边界封装为可复用的智能体技能，团队即调即用、持续迭代。已发布经营分析、客服质检、销售陪练、岗位 SOP 自动化等专家智能体，在 WorkBuddy 专家页面搜索「钟老师」即可找到。</p>
+        <div class="agent-stats">
+          <div><b class="count" data-to="36">0</b><span>企业技能包</span></div>
+          <div><b class="count" data-to="60">0</b><span>青年场景</span></div>
+          <div><b class="count" data-to="60">0</b><span>套专家形象</span></div>
+        </div>
+      </div>
+      <div class="agent-icons reveal">
+        <figure><img src="assets/img/icon-sales.webp" alt="" loading="lazy"><figcaption>销售陪练与转化</figcaption></figure>
+        <figure><img src="assets/img/icon-service.webp" alt="" loading="lazy"><figcaption>客服服务质检</figcaption></figure>
+        <figure><img src="assets/img/icon-growth.webp" alt="" loading="lazy"><figcaption>经营分析与增长</figcaption></figure>
+        <figure><img src="assets/img/icon-security.webp" alt="" loading="lazy"><figcaption>安全合规评估</figcaption></figure>
+        <figure><img src="assets/img/icon-video.webp" alt="" loading="lazy"><figcaption>短视频内容生产</figcaption></figure>
+        <figure><img src="assets/img/icon-delivery.webp" alt="" loading="lazy"><figcaption>项目交付 SOP</figcaption></figure>
+      </div>
+    </div>
+    <figure class="frame frame-browser wide-shot reveal zoomable">
+      <div class="frame-bar"><i></i><i></i><i></i><span>WorkBuddy · 专家中心 · 钟老师</span></div>
+      <img src="assets/img/workbuddy-experts.webp" alt="WorkBuddy 专家智能体页面" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section class="section section-dark" id="opensource">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span>04</span>OPEN SOURCE</p>
+      <h2>可查阅源码的<br><span class="gold-text">AI 工程</span>实践。</h2>
+      <p class="lead">覆盖 RAG 检索、提示词评测、Agent 权限治理、数据质量与成本核算。每个仓库包含源码、测试与 CI 配置。</p>
+    </div>
+    <div class="repos">
+      <a class="repo reveal spot" href="https://github.com/zchstime/sqlite-rag-agent" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">01</span><span class="repo-lang"><i style="--c:#3572A5"></i>Python</span></div>
+        <h4>sqlite-rag-agent</h4>
+        <p class="repo-zh">知识检索参考实现</p>
+        <p>SQLite FTS5 分块检索、BM25 与词法评分、中文双字匹配，生成可追溯的引用证据块，兼容 LLM 接口。</p>
+        <code>$ rag ask "报销流程？" --cite</code>
+      </a>
+      <a class="repo reveal spot" href="https://github.com/zchstime/prompt-regression-gate" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">02</span><span class="repo-lang"><i style="--c:#3572A5"></i>Python</span></div>
+        <h4>prompt-regression-gate</h4>
+        <p class="repo-zh">提示词回归评测</p>
+        <p>JSONL 测试集、文本与 JSON 断言、基线对比与回归门槛，输出机器可读报告与 CI 退出码。</p>
+        <code>$ prg run --baseline main ✓ 98.2%</code>
+      </a>
+      <a class="repo reveal spot" href="https://github.com/zchstime/agent-policy-firewall" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">03</span><span class="repo-lang"><i style="--c:#3572A5"></i>Python</span></div>
+        <h4>agent-policy-firewall</h4>
+        <p class="repo-zh">Agent 工具调用策略层</p>
+        <p>基于 JSON 策略对工具调用给出 allow / review / block 决策，限制路径与域名，输出脱敏审计记录。</p>
+        <code>→ review: rm -rf ./data</code>
+      </a>
+      <a class="repo reveal spot" href="https://github.com/zchstime/csv-lens" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">04</span><span class="repo-lang"><i style="--c:#3572A5"></i>Python</span></div>
+        <h4>csv-lens</h4>
+        <p class="repo-zh">数据质量检查</p>
+        <p>分析字段类型、缺失值、重复行、数值异常与潜在个人信息，本地处理，输出 Markdown 报告。</p>
+        <code>$ csv-lens crm.csv → report.md</code>
+      </a>
+      <a class="repo reveal spot" href="https://github.com/zchstime/llm-usage-ledger" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">05</span><span class="repo-lang"><i style="--c:#3572A5"></i>Python</span></div>
+        <h4>llm-usage-ledger</h4>
+        <p class="repo-zh">模型用量与成本</p>
+        <p>按模型、项目与日期汇总 Token 用量和成本，结合可配置单价给出预算提示。</p>
+        <code>$ ledger summary --by model</code>
+      </a>
+      <a class="repo reveal spot" href="https://github.com/zchstime/ai-customer-segmentation" target="_blank" rel="noopener">
+        <div class="repo-top"><span class="repo-no">06</span><span class="repo-lang"><i style="--c:#d8b97a"></i>Skill</span></div>
+        <h4>ai-customer-segmentation</h4>
+        <p class="repo-zh">客户分群业务技能包</p>
+        <p>将客户属性、行为、交易与反馈转为标签字典、分群规则、画像卡与触达矩阵。</p>
+        <code>→ segments: 6 · personas: 6</code>
+      </a>
+    </div>
+    <div class="center reveal"><a class="btn btn-ghost" href="https://github.com/zchstime" target="_blank" rel="noopener">github.com/zchstime ↗</a></div>
+  </div>
+</section>
+
+<!-- APPS -->
+<section class="section" id="apps">
+  <div class="container">
+    <div class="apps-head">
+      <div class="section-head reveal">
+        <p class="kicker"><span>05</span>APP RELEASES</p>
+        <h2>跨平台产品交付，<br>经得起<span class="gold-text">应用商店</span>审核。</h2>
+        <p class="lead">发布状态以开发者后台为依据：鸿蒙「已上架」与 iOS「可分发」分别统计，准备提交与审核中的应用不计入。</p>
+      </div>
+      <div class="big-nums reveal">
+        <div><b class="count" data-to="12">0</b><span>HarmonyOS<br>已上架</span></div>
+        <div><b class="count" data-to="6">0</b><span>iOS<br>可分发</span></div>
+      </div>
+    </div>
+    <div class="app-grid">
+      <div class="app-col reveal">
+        <figure class="frame frame-browser zoomable">
+          <div class="frame-bar"><i></i><i></i><i></i><span>HarmonyOS 开发者中心</span></div>
+          <img src="assets/img/harmony-console.webp" alt="HarmonyOS 开发者中心应用列表" loading="lazy">
+        </figure>
+        <div class="pills">
+          <span>量感工坊</span><span>问法试验田</span><span>星织谱局</span><span>云候推演所</span><span>尺度漫游馆</span><span>择衡</span><span>折光序庭</span><span>彩序观察室</span><span>微证实验簿</span><span>余量尺</span><span>岔路</span><span>交付探针</span>
+        </div>
+      </div>
+      <div class="app-col reveal">
+        <figure class="frame frame-browser zoomable">
+          <div class="frame-bar"><i></i><i></i><i></i><span>App Store Connect</span></div>
+          <img src="assets/img/ios-console.webp" alt="App Store Connect 应用列表" loading="lazy">
+        </figure>
+        <div class="pills">
+          <span>Packloom</span><span>Pulse Grid</span><span>Loopwell</span><span>TrioDay</span><span>Cashleaf</span><span>Buffer Island</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="section section-dark" id="training">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span>06</span>AI TRAINING</p>
+      <h2>从一次主题分享，<br>到<span class="gold-text">组织级 AI 能力</span>建设。</h2>
+      <p class="lead">面向管理层讲清 AI 的价值与实施路径，也带领学员完成任务拆解、工具操作与成果复核。每一步都指向真实成果。</p>
+    </div>
+
+    <ol class="stages reveal">
+      <li><span>01</span><h4>认知升级</h4><p>理解趋势与边界</p><em>领导干部主题报告</em></li>
+      <li><span>02</span><h4>工具掌握</h4><p>掌握提示与协作方法</p><em>岗位 AI 实战课</em></li>
+      <li><span>03</span><h4>场景融合</h4><p>连接岗位与业务任务</p><em>高价值场景工作坊</em></li>
+      <li><span>04</span><h4>组织落地</h4><p>形成机制与人才梯队</p><em>系列训练营</em></li>
+    </ol>
+
+    <div class="courses reveal">
+      <div class="courses-title">
+        <h3>旗舰课程</h3>
+        <p>可按行业、岗位与成熟度定制</p>
+      </div>
+      <div class="course-list">
+        <div class="course"><span class="who">管理层</span><h5>AI 时代的组织变革：管理者认知升级与战略判断</h5><span class="fmt">主题报告 · 半天</span></div>
+        <div class="course"><span class="who">全员</span><h5>生成式 AI 办公提效：从提示词到高质量成果交付</h5><span class="fmt">实战课 · 1 天</span></div>
+        <div class="course"><span class="who">业务团队</span><h5>AI 赋能企业业务创新：高价值应用场景工作坊</h5><span class="fmt">工作坊 · 1–2 天</span></div>
+        <div class="course"><span class="who">政府机构</span><h5>AI 赋能政务工作：效率、应用与安全边界</h5><span class="fmt">专题课 · 半天–1 天</span></div>
+        <div class="course"><span class="who">技术团队</span><h5>AI 大模型应用开发与鸿蒙生态创新实战</h5><span class="fmt">训练营 · 定制</span></div>
+        <div class="course"><span class="who">进阶员工</span><h5>AI Agent 高级实战：Codex · Claude · WorkBuddy · Skill · MCP</h5><span class="fmt">内训 · 定制</span></div>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <figure class="g g-hero reveal zoomable"><img src="assets/img/train-nanshan-group.webp" alt="南山街道总工会职工素质和技能培训合影" loading="lazy"><figcaption><b>南山街道总工会</b>AI 职场应用 · 职工素质和技能培训</figcaption></figure>
+      <figure class="g reveal zoomable"><img src="assets/img/train-hemingdi.webp" alt="赫名迪科技 AI Agent 高级实战" loading="lazy"><figcaption><b>赫名迪科技</b>AI Agent 高级实战</figcaption></figure>
+      <figure class="g reveal zoomable"><img src="assets/img/train-street.webp" alt="街道干部 WorkBuddy 培训" loading="lazy"><figcaption><b>街道中层干部及领导</b>WorkBuddy 实战办公</figcaption></figure>
+      <figure class="g reveal zoomable"><img src="assets/img/train-lecture.webp" alt="现场授课" loading="lazy"><figcaption><b>三鑫科技</b>WorkBuddy 办公提效实战</figcaption></figure>
+      <figure class="g reveal zoomable"><img src="assets/img/train-nanshan-class.webp" alt="南山街道总工会培训课堂" loading="lazy"><figcaption><b>南山街道总工会</b>AI 工具与职场应用课堂</figcaption></figure>
+      <figure class="g g-wide reveal zoomable"><img src="assets/img/train-panorama.webp" alt="AI 大模型应用课堂" loading="lazy"><figcaption><b>政企技术团队</b>AI 大模型应用实战</figcaption></figure>
+      <figure class="g g-wide reveal zoomable"><img src="assets/img/train-sanxin-group.webp" alt="三鑫科技场地培训合影" loading="lazy"><figcaption><b>三鑫科技</b>AI 职场应用培训合影</figcaption></figure>
+    </div>
+
+    <div class="clients reveal">
+      <div><h5>政府及公共机构</h5><p>深圳龙岗区党委团委<br>深圳市南山街道总工会<br>街道中层干部及领导培训</p></div>
+      <div><h5>科技企业</h5><p>深圳顺丰科技集团<br>深圳三鑫科技<br>赫名迪科技（深圳）有限公司</p></div>
+      <div><h5>教育与人才培养</h5><p>深圳北大青鸟教育<br>传智教育 · 黑马程序员</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="section" id="journey">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker"><span>07</span>JOURNEY</p>
+      <h2>十五年，<br>从写代码到<span class="gold-text">培养人</span>。</h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal"><time>现任</time><div><h4>技术总监</h4><p class="org">珠海市平行时空文化科技有限公司</p><p>负责 AI 产品研发，主导来一桔多端业务平台、电子沙盘、AI 智能体中心与语音 AI 产品。</p></div></li>
+      <li class="reveal"><time>2017 — 2024</time><div><h4>重庆分校校长</h4><p class="org">传智教育 · 黑马程序员</p><p>2018 年带领校区扭亏为盈并向全国分享经验；口碑招生占比达 36.29%，老学员满意度 95.53 分；向总部输送研究员与部门总监。</p></div></li>
+      <li class="reveal"><time>2016 — 2017</time><div><h4>Java 讲师</h4><p class="org">传智教育 · 黑马程序员</p><p>连续 12 个月教学口碑平均 99 分；承接总部技术直播，单场最高 2.6 万人在线。</p></div></li>
+      <li class="reveal"><time>2013 — 2015</time><div><h4>软件工程师 · 开发组长</h4><p class="org">中山易淘电子商务有限公司</p><p>负责网站后台研发，晋升 5 人开发小组组长，涉及淘宝、天猫与阿里巴巴平台。</p></div></li>
+      <li class="reveal"><time>2010 — 2014</time><div><h4>计算机科学与技术 本科</h4><p class="org">五邑大学</p><p>软件设计师资格 · 高级中学信息技术教师资格 · 传智教育优秀教师、优秀校长。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-glow" aria-hidden="true"></div>
+  <div class="container contact-inner">
+    <p class="kicker reveal"><span>08</span>LET'S WORK TOGETHER</p>
+    <h2 class="reveal">让 AI 从一次培训，<br>走向<span class="gold-text">持续发生</span>的组织能力。</h2>
+    <div class="services reveal">
+      <span>政企 AI 培训</span><span>企业智能体共创</span><span>AI 产品咨询与技术赋能</span>
+    </div>
+    <ol class="flow reveal">
+      <li><span>01</span>需求沟通</li><li><span>02</span>方案定制</li><li><span>03</span>培训实施</li><li><span>04</span>成果复盘</li>
+    </ol>
+    <div class="contact-cards reveal">
+      <a href="mailto:zhongchaohui@stimeflow.com"><span>邮箱</span><b>zhongchaohui@stimeflow.com</b></a>
+      <a href="tel:15088134488"><span>电话</span><b>150 8813 4488</b></a>
+      <a href="https://aijiuming.com" target="_blank" rel="noopener"><span>技术主页与课程</span><b>aijiuming.com</b></a>
+      <a href="https://github.com/zchstime" target="_blank" rel="noopener"><span>开源代码</span><b>github.com/zchstime</b></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2026 钟超辉 · ZHONG CHAOHUI</span>
+    <span>深圳 · 珠海 &nbsp;|&nbsp; AI 产品研发 × 政企 AI 赋能</span>
+    <a href="#top">回到顶部 ↑</a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" aria-label="关闭">×</button>
+  <img alt="">
+  <p class="lb-cap"></p>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
