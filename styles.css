@@ -164,6 +164,11 @@ ul, ol { list-style: none; }
 .lead { margin-top: 28px; color: var(--muted); font-size: 17px; line-height: 1.95; max-width: 680px; }
 
 /* ---------- About ---------- */
+.intro-film { max-width: 920px; margin: -28px auto 72px; }
+.intro-stage { border-radius: 22px; overflow: hidden; border: 1px solid var(--line-strong); background: #0c0d12; box-shadow: 0 40px 80px -40px rgba(0,0,0,.85); }
+.intro-stage video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0c0d12; }
+.intro-film figcaption { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; padding: 0 6px; font-size: 13px; color: var(--dim); letter-spacing: .08em; }
+.intro-film figcaption b { font-family: var(--serif); font-weight: 700; font-size: 16px; letter-spacing: .04em; color: var(--text); }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .duo-card { position: relative; padding: 48px; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(160deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); overflow: hidden; }
 .duo-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
