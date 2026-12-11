@@ -354,15 +354,17 @@ ul, ol { list-style: none; }
 .flow li + li::before { content: ""; width: 60px; height: 1px; background: var(--line-strong); margin: 0 18px; }
 .flow span { font-family: var(--mono); font-size: 12px; color: var(--gold); }
 .contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; align-items: stretch; }
+.wx-card { grid-column: span 2; }
 .contact-cards a, .wx-card { display: flex; flex-direction: column; justify-content: center; min-height: 148px; padding: 22px 24px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,.025); transition: border-color .4s, transform .5s var(--ease); }
 .contact-cards a:hover, .wx-card:hover { border-color: var(--gold); transform: translateY(-4px); }
 .contact-cards span { display: block; font-size: 12px; color: var(--dim); letter-spacing: .1em; margin-bottom: 8px; }
 .contact-cards b { font-weight: 500; font-size: 15px; word-break: break-all; }
-.wx-card { margin: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 16px 16px 22px; cursor: zoom-in; }
-.wx-card figcaption { min-width: 0; }
-.wx-card b { font-size: 16px; letter-spacing: .01em; }
+.contact-cards a.wx-card, .wx-card { margin: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 16px 16px 22px; cursor: zoom-in; }
+.wx-card figcaption, .wx-copy { min-width: 0; }
+.wx-card b { font-size: 16px; letter-spacing: .01em; word-break: keep-all; }
 .wx-card small { display: block; margin-top: 8px; color: var(--dim); font-size: 12px; letter-spacing: .08em; }
 .wx-card img { width: 108px; height: 108px; flex: none; object-fit: contain; background: #fff; border-radius: 12px; padding: 5px; }
+.bili-card { cursor: pointer; }
 
 .footer { border-top: 1px solid var(--line); padding: 30px 0; font-size: 13px; color: var(--dim); }
 .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
@@ -398,6 +400,7 @@ ul, ol { list-style: none; }
   .courses { grid-template-columns: 1fr; gap: 32px; padding: 40px; }
   .apps-head { grid-template-columns: 1fr; }
   .contact-cards { grid-template-columns: 1fr 1fr; }
+  .contact-cards > a:not(.bili-card), .wx-card { grid-column: auto; }
 }
 @media (max-width: 860px) {
   .nav-links { position: fixed; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 12px 24px 24px; background: rgba(7,8,12,.96); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line);
@@ -442,6 +445,7 @@ ul, ol { list-style: none; }
   .chip { font-size: 11px; padding: 7px 11px; }
   .chip-1 { left: -2%; } .chip-2 { right: -2%; } .chip-3 { left: -4%; } .chip-4 { right: 0; }
   .pillars, .repos, .bento, .contact-cards { grid-template-columns: 1fr; }
+  .contact-cards > a:not(.bili-card), .wx-card { grid-column: auto; }
   .pillar + .pillar { border-left: 0; border-top: 1px solid var(--line); }
   .tile-wide { grid-column: auto; }
   .tile-wide .tile-img { aspect-ratio: 16 / 9; }
