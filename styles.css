@@ -353,11 +353,16 @@ ul, ol { list-style: none; }
 .flow li { display: flex; align-items: center; gap: 10px; }
 .flow li + li::before { content: ""; width: 60px; height: 1px; background: var(--line-strong); margin: 0 18px; }
 .flow span { font-family: var(--mono); font-size: 12px; color: var(--gold); }
-.contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; }
-.contact-cards a { padding: 26px 24px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,.025); transition: border-color .4s, transform .5s var(--ease); }
-.contact-cards a:hover { border-color: var(--gold); transform: translateY(-4px); }
+.contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left; align-items: stretch; }
+.contact-cards a, .wx-card { display: flex; flex-direction: column; justify-content: center; min-height: 148px; padding: 22px 24px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,.025); transition: border-color .4s, transform .5s var(--ease); }
+.contact-cards a:hover, .wx-card:hover { border-color: var(--gold); transform: translateY(-4px); }
 .contact-cards span { display: block; font-size: 12px; color: var(--dim); letter-spacing: .1em; margin-bottom: 8px; }
 .contact-cards b { font-weight: 500; font-size: 15px; word-break: break-all; }
+.wx-card { margin: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 16px 16px 22px; cursor: zoom-in; }
+.wx-card figcaption { min-width: 0; }
+.wx-card b { font-size: 16px; letter-spacing: .01em; }
+.wx-card small { display: block; margin-top: 8px; color: var(--dim); font-size: 12px; letter-spacing: .08em; }
+.wx-card img { width: 108px; height: 108px; flex: none; object-fit: contain; background: #fff; border-radius: 12px; padding: 5px; }
 
 .footer { border-top: 1px solid var(--line); padding: 30px 0; font-size: 13px; color: var(--dim); }
 .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
